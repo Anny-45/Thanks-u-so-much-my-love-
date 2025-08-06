@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Undme</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="bgMusic" autoplay loop>
+        <source src="assets/bg-music.mp3" type="audio/mp3">
+    </audio>
+    <div class="container">
+        <section class="page" id="page1">
+            <img src="assets/heart.gif" class="heart-gif" />
+            <h1><b style="color: white; font-size: 2em;">I want to say something</b></h1>
+            <p style="color: black;">straight from my ❤️</p>
+            <button onclick="nextPage()">Let me tell you</button>
+        </section>
+
+        <section class="page" id="page2">
+            <h2 class="heading">Some words from my heart</h2>
+            <div class="swiper" id="notesSwiper">
+                <div class="note green">Thank you for always being there when I needed you the most 💚</div>
+                <div class="note orange">Thank you for making my lyf brighter 🌞</div>
+                <div class="note blue">Thank you for making me smile every day 😊</div>
+                <div class="note purple">Thank you for bringing the sunshine into my world ☀️</div>
+                <div class="note brown">Thank you for being the most precious gift of my lyf 🎁</div>
+            </div>
+            <button onclick="nextPage()">Keep Going</button>
+        </section>
+
+        <section class="page" id="page3">
+            <h2 class="heading">Thank you for these beautiful memories</h2>
+            <div class="swiper" id="imageSwiper">
+                <img src="assets/img1.png" class="mem-img" />
+                <img src="assets/img2.jpg" class="mem-img" />
+                <img src="assets/img3.png" class="mem-img" />
+                <img src="assets/img4.jpg" class="mem-img" />
+            </div>
+            <button onclick="nextPage()">One More Thing</button>
+        </section>
+
+        <section class="page" id="page4">
+            <div class="note-box scroll">
+                <p class="note-text">
+My Dearest Love,<br><br>
+I just wanted to take a moment to say thank you—from the bottom of my heart—for everything you do and everything you are.<br><br>
+Thank you for being my safe space, my biggest cheerleader, and my favorite person. Life feels lighter and brighter with you in it. Whether we’re doing something exciting or simply sitting in silence, your presence makes everything better. You have this magical way of turning ordinary moments into memories I want to hold onto forever.<br><br>
+You make me feel so loved, seen, and understood, even on the days when I don’t feel like myself. You’ve stood by me with patience, made me laugh when I wanted to cry, and reminded me every day that love is supposed to feel this comforting and kind.<br><br>
+I’m so grateful for your little gestures, your silly jokes, your warm hugs, and that beautiful heart of yours. Thank you for loving me the way you do—unconditionally and wholeheartedly.<br><br>
+You mean more to me than words could ever say. I love you endlessly, and I can’t wait to keep making memories together.<br><br>
+Forever yours ❤️
+                </p>
+            </div>
+            <button onclick="nextPage()">Show Me What It Is</button>
+        </section>
+
+        <section class="page" id="page5">
+            <img src="assets/hug.gif" class="hug-gif" />
+            <h2 class="hugs-title">Hugs forever</h2>
+            <p class="hugs-text">I wish I could hug you forever....because I love you endlessly</p>
+            <button onclick="nextPage()">I Feel It</button>
+        </section>
+
+        <section class="page" id="page6">
+            <h2 class="thank-title">Thank you for being <span>my favorite person</span>!</h2>
+            <p class="replay-text">Want to feel the magic once more?</p>
+            <button onclick="restart()">Start Again</button>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
